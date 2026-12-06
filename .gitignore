@@ -1,0 +1,20 @@
+.env
+frontend/node_modules/
+frontend/dist/
+backend/vendor/
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+# Respaldos y archivos temporales
+*.bak
+*.bak-*
+*.bak_*
+backup_*/
+*_respaldo_*.sql
+diagnostico_charset.php
+
+# Respaldo del repositorio anterior
+.git-respaldo-anterior/
+
+# Scripts SQL de prueba
+correcciones_ortografia_prueba.sql
